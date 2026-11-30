@@ -7,7 +7,7 @@
 // @namespace         ageha.com/common
 // @author            ageha
 // @license           BSD 3-clause Clear License
-// @version           1.5.0.50
+// @version           1.5.0.51
 // @grant             none
 // @include           *://*.*.*//*
 // @updateURL         https://github.com/aghea/private-ad-block-filter/raw/master/common/commonRegexDef.user.js
@@ -17,8 +17,8 @@
 function initRegexArray(){
     ///\d{1,4}(\.[0-9]{1,2})万?元起?/,
     var re1=/\d{1,4}(\.[0-9]{1,2})?\u0020?\u4e07?\u5143\u8d77?/;
-    //限时 新低 立减 到手 低至 大促 预售 包邮 直降 抄底 秒杀 狂促 商超 券后
-    var re2=/\u9650\u65f6|\u65b0\u4f4e|\u7acb\u51cf|\u5230\u624b|\u4f4e\u81f3|\u5927\u4fc3|\u9884\u552e|\u5305\u90ae|\u76f4\u964d|\u6284\u5e95|\u79d2\u6740|\u72c2\u4fc3|\u5546\u8d85|\u5238\u540e/;
+    //限时 新低 立减 到手 低至 大促 预售 包邮 直降 抄底 秒杀 狂促 商超 券后 图赏
+    var re2=/\u9650\u65f6|\u65b0\u4f4e|\u7acb\u51cf|\u5230\u624b|\u4f4e\u81f3|\u5927\u4fc3|\u9884\u552e|\u5305\u90ae|\u76f4\u964d|\u6284\u5e95|\u79d2\u6740|\u72c2\u4fc3|\u5546\u8d85|\u5238\u540e|\u56fe\u8d4f/;
     //xx.xx折
     var re3=/\d{1,2}(\.[0-9]{1,2})\u6298/;
     //俞浩 罗永浩 李国庆 周鸿祎 董明珠 吴京 余承东 徐直军 李想 李瑞峰 王自如 董宇辉 姚安娜 郑爽 邓承浩 张勇 刘畊宏 魏建军 尹同跃 唐尚珺 于东来 张雪峰 韩路 车评人 车博主 陈震
