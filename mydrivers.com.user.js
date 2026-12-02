@@ -7,7 +7,7 @@
 // @namespace         ageha.com/mydrivers
 // @author            ageha
 // @license           BSD 3-clause Clear License
-// @version           4.0.2.1
+// @version           4.0.3.0
 // @grant             none
 // @include           *://*.mydrivers.com/*
 // @updateURL         https://github.com/aghea/private-ad-block-filter/raw/master/mydrivers.com.user.js
@@ -98,6 +98,63 @@ function removeUnwanted(){
     $('.afimg_container').remove();
     $('.i1vbApifa5').remove();
     $('.jdong1div_double').remove();
+
+    $('.adsbygoogle').remove();
+    $('.baidu').remove();
+    $('.baidu_left').remove();
+    $('.bqian').remove();
+    $('.bqian1').remove();
+    $('.chunjie').remove();
+    $('.dashang').remove();
+    $('.duilian_close2').remove();
+    $('.end').remove();
+    $('.ewmer2').remove();
+    $('.guanzhu').remove();
+    $('.guoqing').remove();
+    $('.hdnewyear').remove();
+    $('.hot.photo').remove();
+    $('.holiday').remove();
+    $('.jdong11').remove();
+    $('.jdong11bg').remove();
+    $('.jdong1div_double').remove();
+    $('.jieri').remove();
+    $('.main_title').remove();
+    $('.main_right').remove();
+    $('.module_info').remove();
+    $('.nav').remove();
+    $('.nav_box').remove();
+    $('.news_bt1').remove();
+    $('.news_lb').remove();
+    $('.news_right').remove();
+    $('.news_t66j_d.t1j_l0ist20_tu2020').remove();
+    $('.newsinfo_vedio').remove();
+    $('.pageFooter').remove();
+    $('.pathway').remove();
+    $('.plun_box').remove();
+    $('.pce_list').remove();
+    $('.share').remove();
+    $('.shidian').remove();
+    $('.taobao_tab').remove();
+    $('.top').remove();
+    $('.top_1a').remove();
+    $('.url').remove();
+    $('.xguan_pce').remove();
+    $('.xianguan').remove();
+    $('.yuandan').remove();
+    $('.zcdf').remove();
+    $('.zhongqiu').remove();
+    $('.zhuanzai').remove();
+    
+    $('#AiSummaryLink').remove();
+    $('#commentsiframe').remove();
+    $('#footer').remove();
+    $('#hostnews_list').remove();
+    $('#i_lastnext').remove();
+    $('#i_yuedu_content').remove();
+    $('#menu_m').remove();
+    $('#pf_bj').remove();
+    $('#pf_html').remove();
+    $('#weixin').remove();
 }
 function removeADSpan(){
     // 00：00  ？日
