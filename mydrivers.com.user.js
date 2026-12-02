@@ -250,11 +250,12 @@ function resizeNewsInfoP(){
 }
 
 function homePage(){
+    removeUnwanted();
   closePopDivAd();
   removeAd();
   removeADSpan();
   removeBadNews();
-  removeUnwanted();
+  
 }
 function newsInfoPage(){
   hidetj_bottom();
