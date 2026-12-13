@@ -7,7 +7,7 @@
 // @namespace         ageha.com/mydrivers
 // @author            ageha
 // @license           BSD 3-clause Clear License
-// @version           4.0.3.2
+// @version           4.0.3.3
 // @grant             none
 // @include           *://*.mydrivers.com/*
 // @updateURL         https://github.com/aghea/private-ad-block-filter/raw/master/mydrivers.com.user.js
@@ -169,7 +169,7 @@ function removeUnwanted(){
     $('.tgbaobei').remove();
     $('.navs_newsinfo.xg_newsinfo').remove();
     $('.shoulu').remove();
-    $('.bg').remove();
+    $('._bg').remove();
     $('#a_showhotnews_list_dia').remove();
     $('#pageMuLu').remove();
 }
