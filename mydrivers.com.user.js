@@ -7,7 +7,7 @@
 // @namespace         ageha.com/mydrivers
 // @author            ageha
 // @license           BSD 3-clause Clear License
-// @version           4.0.3.3
+// @version           4.0.4.0
 // @grant             none
 // @include           *://*.mydrivers.com/*
 // @updateURL         https://github.com/aghea/private-ad-block-filter/raw/master/mydrivers.com.user.js
@@ -34,6 +34,11 @@ function removeBadNews(){
               childnode.classList.remove("bad_news");
           }
       }
+  }
+  var lis = document.getElementsByClassName("bad_news");
+  for(idx = 0; idx < lis.length; idx++){
+      var li = lis[idx];
+      li.classList.remove("bad_news");
   }
 }
 //删除red样式
@@ -179,12 +184,15 @@ function removeADSpan(){
     //广告 推 好物 
     var re = /\u5e7f\s*\u544a|\u63a8|\u597d\s*\u7269/;
     var spans = document.getElementsByTagName("span");
-    for(var span of spans){
-        if(re.test(span.innerText)){
-            var li = span.parentNode;
-            li.removeChild(span.previousSibling);
-            li.removeChild(span);
+    try{
+        for(var span of spans){
+            if(re.test(span.innerText)){
+                var li = span.parentNode;
+                li.removeChild(span.previousSibling);
+                li.removeChild(span);
+            }
         }
+    }catch(err){
     }
 }
 function removeYjgg(){
